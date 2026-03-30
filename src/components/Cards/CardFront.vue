@@ -30,7 +30,8 @@
 
     computed:{
       imageUrl(){
-        return this.imgSrc?this.imgSrc:"https://www.aidedd.org/dnd/images/goblin.jpg"
+        // return this.imgSrc?this.imgSrc:"https://www.aidedd.org/dnd/images/goblin.jpg"
+        return this.imgSrc?this.imgSrc:"https://abrakadabra.fun/uploads/posts/2022-03/1646799081_4-abrakadabra-fun-p-gigantskii-pauk-dnd-7.jpg"
         // return this.imgSrc?this.imgSrc:"https://cdn.discordapp.com/attachments/321941760911736833/1024787851688288316/telecharge_4.gif"
       },
     },
@@ -61,7 +62,7 @@
       </div>
       <div class="statElem">
         <div class="statTitle">To Hit</div>
-        <div>{{ monsterStats?.to_hit || '+3' }}</div>
+        <div>{{ monsterStats?.to_hit || '+2' }}</div>
       </div>
       <div class="statElem">
         <div class="statTitle">DMG</div>
@@ -98,7 +99,7 @@
     text-transform: capitalize;
     min-width: 15rem;
     max-width: 25rem;
-    height: 3rem;
+    height: 2.5rem;
     background-color: black;
     border-radius: 5px 5px 0 0;
     display: grid;
@@ -154,7 +155,7 @@
   .card-image{
     object-fit: fill;
     width: calc(25rem - 10px);
-    height:29.5rem;
+    height:25.5rem;
     border-style: solid;
     border-width: 0px 5px;
     border-color: black;
@@ -179,6 +180,7 @@
   .footer-ul{
     list-style: none;
     padding-inline-start: 0px;
+    margin: 0;
   }
   .footer-text{
     /* text-transform: capitalize; */
