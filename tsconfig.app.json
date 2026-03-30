@@ -5,8 +5,15 @@
   "compilerOptions": {
     // Extra safety for array and object lookups, but may have false positives.
     "noUncheckedIndexedAccess": true,
+    "module": "esnext",
+    "target": "es2020",
+    // "strict": true,
+    // "esModuleInterop": true,
+    // "moduleResolution": "node",
+    // "forceConsistentCasingInFileNames": true,
 
     // Path mapping for cleaner imports.
+    "baseUrl": "",
     "paths": {
       "@/*": ["./src/*"]
     },
